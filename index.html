@@ -1,81 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>35 Days of Love</title>
-<style>
-  body { font-family: Arial, sans-serif; text-align: center; background-color: #fff0f5; color: #333; margin: 0; padding: 20px; }
-  h1 { color: #e60073; }
-  iframe { margin-top: 20px; border: none; }
-  .message { font-size: 1.5em; margin-top: 20px; color: #e60073; }
-</style>
+    <title>Mon Amour</title>
 </head>
 <body>
-
-<h1>💖 35 Days of Love 💖</h1>
-<div id="content"></div>
-
-<script>
-  const startDate = new Date();
-  startDate.setDate(startDate.getDate() + 1);
-
-  const playlist = [
-    {title: "FKJ – So Much to Me", id: "trvtt7hN720"},
-    {title: "Lianne La Havas – Unstoppable", id: "dM5n4V37fls"},
-    {title: "53 Thieves – What You Do to Me", id: "TqBwpTFLiVA"},
-    {title: "Fred Again – Faisal (Envelops Me)", id: "V6Fxm0q_g5s"},
-    {title: "Daniel Caesar – Get You", id: "uQFVqltOXRg"},
-    {title: "Juliette Armanet – Boum Boum Baby", id: "v4lZ-mzHtLY"},
-    {title: "Florence + The Machine – You've Got the Love (Jamie XX Remix)", id: "lpjLUlisjbA"},
-    {title: "Coldplay – Magic", id: "Qtb11P1FWnc"},
-    {title: "Flume – I Met You", id: "KxJdMhfn9g4"},
-    {title: "Jungle – I've Been in Love", id: "sM1JpKN_6bE"},
-    {title: "(((0))) – Say It. (feat FKJ)", id: "ZCzM3nq7WJ4"},
-    {title: "L'impératrice – Agitations tropicales", id: "f2pHz5Af1xg"},
-    {title: "Angèle – A Little More", id: "t8hB1D3oYZM"},
-    {title: "Ezra Collective – God Gave Me Feet For Dancing", id: "Vyr8rdP8kV0"},
-    {title: "Kaytranada – What You Need", id: "jSTk5nMkMhg"},
-    {title: "Khalid – Know Your Worth", id: "uIVckdVbLJQ"},
-    {title: "Darius – Equilibrium", id: "fY1Vj2eS4Ho"},
-    {title: "Disiz – Melodrama", id: "L-2INqzEhJ8"},
-    {title: "Olivia Dean – Dive", id: "kU1xRITz7xo"},
-    {title: "Paradis bleu – Revers gagnant", id: "1EZ_7Lt3uJA"},
-    {title: "Lianne La Havas – Bittersweet Symphony", id: "H6oDCWc3Oug"},
-    {title: "Swing – Rivage", id: "Jd8Rz3rZ3T0"},
-    {title: "Drake – Passionfruit", id: "w-1QKZ2dJcE"},
-    {title: "The XX – Infinity", id: "8EIJB_zHw94"},
-    {title: "Syreeta – To Know You Is to Love You", id: "kNdbpZkUQ7Q"},
-    {title: "A Tribe Called Quest – Jazz (We've Got)", id: "zC8nqUpnE0g"},
-    {title: "Alt-J – Taro", id: "aAGs5W7EOxs"},
-    {title: "Stromae – Je Cours", id: "6v3F03w6eIQ"},
-    {title: "The XX – Crystalised", id: "MClj3xK1Drk"},
-    {title: "Arctic Monkeys – Still Take You Home", id: "u1VJW0z1mZk"},
-    {title: "Sofiane Pamart – Aurora", id: "8rKZf5jqk4U"},
-    {title: "Parcels – yougotmefeeling", id: "EmQ1fEedHJc"},
-    {title: "Rudimental – Waiting All Night", id: "j6ZEYX_2L_w"},
-    {title: "Flume – Sleepless", id: "t4WQ4nbuZJ4"},
-    {title: "Theodora – Ils Me Rient Tous Au Nez", id: "oD3z4FkH8qk"
-  ];
-
-  const today = new Date();
-  const diffDays = Math.floor((today - startDate) / (1000*60*60*24));
-  const content = document.getElementById('content');
-
-  if(diffDays < 0) {
-    content.innerHTML = "<p>💌 Come back tomorrow to start your 35 days of love!</p>";
-  } else if(diffDays >= playlist.length) {
-    content.innerHTML = '<p>💌 Your 35-day journey is over! ❤️</p>';
-  } else {
-    const song = playlist[diffDays];
-    let html = `<h2>${song.title}</h2>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/${song.id}?autoplay=1" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
-    if(diffDays === playlist.length - 1) {
-      html += '<div class="message">À ce soir mon amour, we did it! 💖</div>';
-    }
-    content.innerHTML = html;
-  }
-</script>
-
+    <h1>Welcome to Mon Amour</h1>
+    <p>This is a sample webpage.</p>
 </body>
 </html>
